@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>favicon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="favicon.ico" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="MySqlConnector" Version="2.4.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+    <ProjectReference Include="..\LTN.CS.Base\LTN.CS.Base.csproj" />
+    <ProjectReference Include="..\LTN.CS.BusinessForm\LTN.CS.BusinessForm.csproj" />
+    <ProjectReference Include="..\LTN.CS.Client.Resource\LTN.CS.Client.Resource.csproj" />
+    <ProjectReference Include="..\LTN.CS.DatabaseAccessor\LTN.CS.DatabaseAccessor.csproj" />
+    <ProjectReference Include="..\LTN.CS.HardSDK\LTN.CS.HardSDK.csproj" />
+    <ProjectReference Include="..\LTN.CS.Model\LTN.CS.Model.csproj" />
+    <ProjectReference Include="..\LTN.CS.Services\LTN.CS.Services.csproj" />
+  </ItemGroup>
+
+</Project>

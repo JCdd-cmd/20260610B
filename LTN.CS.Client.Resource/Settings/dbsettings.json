@@ -1,0 +1,52 @@
+{
+  // 请配置MainDB为你想要的主库的ConnId值,并设置对应的Enabled为true；
+  // *** 单库操作，把 MutiDBEnabled 设为false ***；
+  // *** 多库操作，把 MutiDBEnabled 设为true，其他的从库Enabled也为true **；
+
+  "MainDB": "MainDb", //当前项目的主库，所对应的连接字符串的Enabled必须为true
+  "MutiDBEnabled": true, //是否开启多库模式
+  "TimeConsumingSqlTotalSeconds": 2,
+  "DBS": [
+    /*
+      对应下边的 DBType
+      MySql = 0, //server=localhost;Database=SqlSugar4xTest;Uid=root;Pwd=haosql;min pool size=1;AllowLoadLocalInfile=true
+      SqlServer = 1, //Server=localhost;Database=JH4N_V3_Platform;User Id=sa;Password=cmmiml3;MultipleActiveResultSets=True;Min Pool Size=5;Max Pool Size=512;
+      Sqlite = 2, //DataSource=c:\database\SqlSugar4xTest.sqlite
+      Oracle = 3, //Data Source=localhost/orcl;User ID=system;Password=haha
+      PostgreSQL = 4, //PORT=5432;DATABASE=SqlSugar4xTest;HOST=localhost;PASSWORD=haosql;USER ID=postgres
+      Dm = 5, //PORT=5236;DATABASE=DAMENG;HOST=localhost;PASSWORD=SYSDBA;USER ID=SYSDBA
+      Kdbndp = 6,
+      Oscar = 7,
+      MySqlConnector = 8,
+      Access = 9,
+      OpenGauss = 10,
+      QuestDB = 11,
+      HG = 12,
+      ClickHouse = 13,
+      GBase = 14,
+    */
+    {
+      "CommandTimeOutTotalSeconds": 20,
+      "EnableTimeConsumingSqlLog": false, //启用耗时sql记录
+      "EnableSqlAOPLog": false, //是否SQL 日志
+      "EnableInitDb": false, //启用库表初始化
+      "EnableInitSeed": false, //启用种子初始化
+      "EnableDiffLog": false, //启用库表差异日志
+      "EnableUnderLine": false, //启用驼峰转下划线
+      "SqlServerCodeFirstNvarchar": false, //建表字符串默认Nvarchar
+      "IsNoReadXmlDescription": false,
+      "TableEnumIsString": false,
+      "IsAutoToUpper": false, //是否转大写，默认是转大写的可以禁止转大写  
+      "PgSqlIsAutoToLowerCodeFirst": false, //增删查改支持驼峰表 不规范表（不自动转小写） 类是什么样，表就什么样，大小写和数据库一模一样
+      "PgSqlIsAutoToLower": false, // 建表建驼峰表 不规范表（不自动转小写） 类是什么样，表就什么样，大小写和数据库一模一样
+      "DisableMillisecond": false,
+      "DisableNvarchar": false,
+      "EnableOracleIdentity": false, //启用Oracle自增列，需要12C以上版本，11G看文档1.1
+      "ConfigId": "MainDb",
+      "DBType": "Mysql",
+      "Enabled": true,
+      "HitRate": 40,
+      "ConnectionString": "server=192.168.1.100;Database=Identify_db;Uid=mysql;Pwd=admin@12345;SslMode=none;AllowPublicKeyRetrieval=True;Min Pool Size=5;"
+    }
+  ]
+}

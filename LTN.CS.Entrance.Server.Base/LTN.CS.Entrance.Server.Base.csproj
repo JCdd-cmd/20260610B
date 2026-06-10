@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk;Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<OutputType>Library</OutputType>
+		<TargetFrameworks>net6.0-Windows;</TargetFrameworks>
+		<TargetPlatformIdentifier>WINDOWS</TargetPlatformIdentifier>
+		<Nullable>enable</Nullable>
+		<UseWindowsForms>True</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<EnforceCodeStyleInBuild>True</EnforceCodeStyleInBuild>
+		<ServerGarbageCollection>true</ServerGarbageCollection>
+		<ApplicationIcon>favicon.ico</ApplicationIcon>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Content Include="favicon.ico" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="6.0.33" />
+		<PackageReference Include="Microsoft.AspNetCore.SignalR.Protocols.Json" Version="6.0.33" />
+		<PackageReference Include="MySqlConnector" Version="2.4.0" />
+		<PackageReference Include="Serilog.Extensions.Hosting" Version="5.0.1" />
+		<PackageReference Include="SixLabors.ImageSharp" Version="3.1.11" />
+		<PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="6.5.0" />
+		<PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="6.5.0" />
+	</ItemGroup>
+
+
+	<ItemGroup>
+		<ProjectReference Include="..\LTN.CS.Base\LTN.CS.Base.csproj" />
+		<ProjectReference Include="..\LTN.CS.BusinessForm\LTN.CS.BusinessForm.csproj" />
+		<ProjectReference Include="..\LTN.CS.DatabaseAccessor\LTN.CS.DatabaseAccessor.csproj" />
+		<ProjectReference Include="..\LTN.CS.HardSDK\LTN.CS.HardSDK.csproj" />
+		<ProjectReference Include="..\LTN.CS.Model\LTN.CS.Model.csproj" />
+		<ProjectReference Include="..\LTN.CS.Services\LTN.CS.Services.csproj" />
+	</ItemGroup>
+
+</Project>

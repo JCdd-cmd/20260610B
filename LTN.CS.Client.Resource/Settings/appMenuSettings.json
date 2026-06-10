@@ -1,0 +1,47 @@
+﻿{
+  "OpenForm": "主画面",
+  "Menus": [
+    {
+      "Name": "主画面",
+      "UserControlKey": "SinteringIdentificationMainControl", //ClientTrackMainUserControl
+      "Enabled": true,
+      "IsDispose": false
+    }
+    //{
+    //  "Name": "识别记录",
+    //  "UserControlKey": "IdentificationRecordUserControl",
+    //  "Enabled": true,
+    //  "IsDispose": true
+    //},
+    //{
+    //  "Name": "操作履历",
+    //  "UserControlKey": "OperationLogUserControl",
+    //  "Enabled": true,
+    //  "IsDispose": true
+    //},
+    //{
+    //  "Name": "人工确认",
+    //  "UserControlKey": "ManualCheckUserControl",
+    //  "Enabled": true,
+    //  "IsDispose": true
+    //},
+    //{
+    //  "Name": "识别率统计",
+    //  "UserControlKey": "RecognitionRateStatisticsUserControl",
+    //  "Enabled": true,
+    //  "IsDispose": true
+    //},
+    //{
+    //  "Name": "连铸识别率统计",
+    //  "UserControlKey": "RecognitionRateCCMStatisticsUserControl",
+    //  "Enabled": true,
+    //  "IsDispose": true
+    //},
+    //{
+    //  "Name": "识别率统计(按天)",
+    //  "UserControlKey": "RecognitionRateEverydayStatisticsUserControl",
+    //  "Enabled": true,
+    //  "IsDispose": true
+    //}
+  ]
+}
